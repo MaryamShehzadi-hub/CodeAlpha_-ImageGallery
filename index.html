@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Flower Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Beautiful Flower Gallery</h1>
+        <p>Explore the beauty of different flowers</p>
+    </header>
+
+    <main class="gallery-container">
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Flowers</button>
+            <button class="filter-btn" data-filter="rose">Roses</button>
+            <button class="filter-btn" data-filter="lily">Lilies</button>
+            <button class="filter-btn" data-filter="tulip">Tulips</button>
+            <button class="filter-btn" data-filter="daffodil">Daffodils</button>
+            <button class="filter-btn" data-filter="cherry-blossom">Cherry Blossoms</button>
+            <button class="filter-btn" data-filter="marigold">Marigolds</button>
+        </div>
+
+        <div class="gallery">
+
+            <!-- Roses -->
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbBcDijV0r0dg7uBHSlJp1YzpL50K9RHTh6uIiWwfKJw&s=10" alt="Red Rose" data-category="rose">
+                <p class="flower-name">Red Rose</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKn39EBGgLBw-rP0--ais6DbKls8LrcgQwvZ3v7BGy2A&s=10" alt="Pink Rose" data-category="rose">
+                <p class="flower-name">Pink Rose</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKkeVnFtWnzVq-u1xPYOXUAdWE8pCA8LRWT-aex2xswA&s=10" alt="White Rose" data-category="rose">
+                <p class="flower-name">White Rose</p>
+            </div>
+
+            <!-- Lilies -->
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXVoULHE9eDthM7uRJu4_7muiuIAX0WXyF58P1imWtAQ&s=10" alt="White Lily" data-category="lily">
+                <p class="flower-name">White Lily</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqnk_L-hlX9c4u8BbwDE_onkGcu20KzcWRzi0YZKKqeg&s=10" alt="Pink Lily" data-category="lily">
+                <p class="flower-name">Pink Lily</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-mc4qhsboe7JypwyGAMlu6wA_4g0bFhcUYIK9_WuK3Q&s=10" alt="Orange Lily" data-category="lily">
+                <p class="flower-name">Orange Lily</p>
+            </div>
+
+            <!-- Tulips -->
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBZ7sPvAdbDxsUOff86_LNe9alhvGcFngzBHex8BCmwQ&s=10" alt="Red Tulip" data-category="tulip">
+                <p class="flower-name">Red Tulip</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf6qmyblEa1lngh1icR-WvyCkZi5dp9bWzQifEdQQDxA&s=10" alt="Yellow Tulip" data-category="tulip">
+                <p class="flower-name">Yellow Tulip</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2mVKSpa5la-98vGSrf710wE8MiBY3S0Cv6by8I0lKVg&s=10" alt="Purple Tulip" data-category="tulip">
+                <p class="flower-name">Purple Tulip</p>
+            </div>
+
+            <!-- Daffodils -->
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_5hABPAOJucv747OppS1dlBjjvdm0Umd8VCwOinFkSQ&s=10" alt="Yellow Daffodil" data-category="daffodil">
+                <p class="flower-name">Yellow Daffodil</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmihTn6flz5xhcAFJDWcLz68Swq6-6hy4AgaJCGoyY8Q&s=10" alt="White Daffodil" data-category="daffodil">
+                <p class="flower-name">White Daffodil</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_RjPXSCdSWiF3WT2koo2ULi6DEH5rUmr9Y_qDiGyAvw&s=10" alt="Spring Daffodil" data-category="daffodil">
+                <p class="flower-name">Spring Daffodil</p>
+            </div>
+
+            <!-- Cherry Blossoms -->
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbkV-cIVA9X3Nd_N4NYZ1_9zLCI199xTJdd-fbG0ukg&s=10" alt="Pink Cherry Blossom" data-category="cherry-blossom">
+                <p class="flower-name">Pink Cherry Blossom</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKjOcDTS2HrJZ6sA-bvqAC0d_Lro3o7Ib8cA-bEHqy7Q&s=10" alt="White Cherry Blossom" data-category="cherry-blossom">
+                <p class="flower-name">White Cherry Blossom</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGaYPE4YarGFi-cu3iPDMZGkvDNhPJfVC_-aoLbc543w&s=10" alt="Sakura Blossom" data-category="cherry-blossom">
+                <p class="flower-name">Sakura Blossom</p>
+            </div>
+
+            <!-- Marigolds -->
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPGq8VPQLZbSXKpLTXnlplv_AEsolRampqk2nfP_upRg&s=10" alt="Orange Marigold" data-category="marigold">
+                <p class="flower-name">Orange Marigold</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfQiR7cNYWaR9ZoaREd6POGZNRlqr_91aAvgrRSb352w&s=10" alt="Yellow Marigold" data-category="marigold">
+                <p class="flower-name">Yellow Marigold</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEjoyl5tdZgoVKgFoveCE8VL940Kr-ykxQFnETLQp-dQ&s=10" alt="African Marigold" data-category="marigold">
+                <p class="flower-name">African Marigold</p>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close">&times;</span>
+        <button id="prev">❮</button>
+        <img id="lightbox-img" src="" alt="Selected flower">
+        <button id="next">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
